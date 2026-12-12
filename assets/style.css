@@ -127,3 +127,8 @@ html.anim .rv.in{opacity:1;transform:none}
 .maps .lead{margin-top:16px}
 .mods1{grid-template-columns:1fr}
 @media (max-width:860px){.cmp3 .crow p:first-of-type::before{content:"Карты и сервис записи: "}.cmp3 .crow p:last-child::before{content:"Свой сайт: "}}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,260px));gap:clamp(18px,3vw,44px);margin-top:clamp(30px,4vw,56px)}
+.tri figure{display:flex;flex-direction:column;gap:12px}
+.ynote{margin-top:clamp(28px,3.4vw,44px)}.ynote a{text-decoration:underline}
+@media (max-width:860px){.tri{grid-template-columns:1fr}.tri .phone{max-width:300px}}
+body.svc h1 span{mix-blend-mode:multiply}
