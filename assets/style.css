@@ -120,3 +120,10 @@ html.anim .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-
 html.anim .rv.rv-img{transform:translateY(24px) scale(.98)}
 html.anim .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html.anim .rv{opacity:1;transform:none;transition:none}}
+
+/* maps block */
+.maps{margin-top:clamp(64px,8vw,110px)}
+.sub{font-size:clamp(28px,3.4vw,50px);line-height:1.08;font-weight:700;letter-spacing:-.03em;max-width:20em}
+.maps .lead{margin-top:16px}
+.mods1{grid-template-columns:1fr}
+@media (max-width:860px){.cmp3 .crow p:first-of-type::before{content:"Карты и сервис записи: "}.cmp3 .crow p:last-child::before{content:"Свой сайт: "}}
