@@ -146,3 +146,6 @@ body.svc h1 span{mix-blend-mode:multiply}
 .tel.site{font-size:clamp(24px,3vw,44px);letter-spacing:-.02em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px;word-break:break-all}
 .csoon{margin-top:22px;font-size:17px;color:#d8d6cf}
 @media(max-width:760px){.alogo{font-size:17px;gap:9px}.alogo svg{height:34px}}
+/* маркер в заголовке первого экрана: плашка под буквами, чтобы хвостики букв верхней строки были поверх неё */
+.cgrid h1{position:relative;z-index:0}
+.cgrid h1 span{position:relative;z-index:-1}
