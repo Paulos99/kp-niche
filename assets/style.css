@@ -137,3 +137,12 @@ body.svc h1 span{mix-blend-mode:multiply}
 @media (max-width:860px){
  .float{right:auto;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:calc(100vw - 104px);padding:13px 20px;font-size:15px;line-height:1.2;white-space:nowrap}
 }
+/* Актуалити: логотип и контакты */
+@font-face{font-family:"Montserrat";src:url(fonts/Montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+.alogo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#2b2526;font-family:Montserrat,Inter,sans-serif;font-weight:800;font-size:20px;letter-spacing:.02em;line-height:1}
+.alogo svg{height:40px;width:auto;display:block}.alogo .m1{fill:#2b2526}
+.light .alogo{color:#fff}.light .alogo .m1{fill:#fff}
+.clogo.light>span{display:none}
+.tel.site{font-size:clamp(24px,3vw,44px);letter-spacing:-.02em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px;word-break:break-all}
+.csoon{margin-top:22px;font-size:17px;color:#d8d6cf}
+@media(max-width:760px){.alogo{font-size:17px;gap:9px}.alogo svg{height:34px}}
